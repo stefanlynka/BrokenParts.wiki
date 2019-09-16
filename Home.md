@@ -11,6 +11,6 @@ You'll have to plan carefully and think quickly if you want to earn a medal. And
 
 ![Medals](https://i.ibb.co/9ZbtzRd/Dev-Time.png)
 
-And the acorns you win for getting medals can even be spent on outfits!
+And the acorns you win for getting medals can be spent on outfits!
 
 ![Shop](https://im4.ezgif.com/tmp/ezgif-4-18e1cba7d26e.gif)
