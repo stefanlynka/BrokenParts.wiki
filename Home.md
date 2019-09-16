@@ -3,7 +3,9 @@ Welcome to the BrokenParts wiki!
 This platformer is designed for people who love to blitz through SuperMeatBoy levels or beat portal using as few portals as possible. Or both!
 Using a variety of abilities that teleport you around the screen, you'll have to collect every acorn before heading to the exit. 
 
-![](https://pasteboard.co/IxE0Bxc.gif)
+Inline-style: 
+![test](https://pasteboard.co/IxE2jkV.png)
+
 
 But how quickly can you do it? And using how many moves?
 
